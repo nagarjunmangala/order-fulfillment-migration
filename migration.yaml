@@ -1,0 +1,24 @@
+platform:
+  version: 0.1.0
+
+migration:
+  name: order-fulfillment
+  source: pega
+
+source:
+  bodies: ~/migration/data/bodies
+
+target:
+  backend: spring
+  frontend: angular
+  workflow: temporal
+  database: oracle
+
+output:
+  directory: ./generated
+
+reports:
+  directory: ./reports
+
+artifacts:
+  directory: ./artifacts
